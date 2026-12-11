@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>珠海航展与澳门周末路线地标 (2026.12.11-12.13)</name>
+    <description>深圳-珠海-航展-澳门-深圳 关键交通枢纽、住宿、洗浴中心、小红书经典机位与核心娱乐场坐标标定</description>
+    
+    <Style id="station">
+      <IconStyle>
+        <scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="hotel">
+      <IconStyle>
+        <scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/lodging.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="airshow">
+      <IconStyle>
+        <scale>1.3</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/airports.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="sight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="port">
+      <IconStyle>
+        <scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/ferry.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="casino">
+      <IconStyle>
+        <scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon>
+      </IconStyle>
+    </Style>
+
+    <!-- 枢纽 -->
+    <Placemark>
+      <name>深圳北站</name>
+      <description>深圳高铁核心枢纽，往返珠海直达动车发车站</description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>114.0298,22.6094,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>珠海站 / 珠机城际首发站</name>
+      <description>紧邻拱北口岸，周六乘 06:20 珠机城际直奔航展</description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>113.5489,22.2155,0</coordinates></Point>
+    </Placemark>
+
+    <!-- 周五洗浴过夜 -->
+    <Placemark>
+      <name>自然汤泉·休闲汗蒸洗浴SPA</name>
+      <description>周五夜宿推荐，桂花北路112号。含哈根达斯、水果自助、过夜胶囊仓及自助早餐</description>
+      <styleUrl>#hotel</styleUrl>
+      <Point><coordinates>113.5358,22.2312,0</coordinates></Point>
+    </Placemark>
+
+    <!-- 周六航展 -->
+    <Placemark>
+      <name>珠海国际航展中心 (金湾展馆)</name>
+      <description>第十六届中国航展主展区，歼-35A、歼-20、苏-57飞行表演与地面重装动态演示</description>
+      <styleUrl>#airshow</styleUrl>
+      <Point><coordinates>113.3762,22.0125,0</coordinates></Point>
+    </Placemark>
+
+    <!-- 周六酒店 -->
+    <Placemark>
+      <name>星程酒店 (珠海拱北口岸富华里店)</name>
+      <description>周六晚入住，2024开业新店。香洲区建业五路2号，富华里商业街旁</description>
+      <styleUrl>#hotel</styleUrl>
+      <Point><coordinates>113.5321,22.2346,0</coordinates></Point>
+    </Placemark>
+
+    <!-- 口岸与水路 -->
+    <Placemark>
+      <name>拱北口岸 / 澳门关闸</name>
+      <description>通关时间 06:00-次日01:00，出关右侧直接搭乘各大酒店免费发财车</description>
+      <styleUrl>#port</styleUrl>
+      <Point><coordinates>113.5501,22.2141,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>湾仔口岸客运码头</name>
+      <description>客轮5分钟速达澳门内港司打口，票价约30元，避开陆路排队高峰</description>
+      <styleUrl>#port</styleUrl>
+      <Point><coordinates>113.5332,22.1978,0</coordinates></Point>
+    </Placemark>
+
+    <!-- 澳门经典地标与小红书爆款机位 -->
+    <Placemark>
+      <name>新葡京大堂 (赌王珍宝展)</name>
+      <description>陈列“何鸿燊之星”巨型钻石与圆明园马首铜像，奢华金殿大堂</description>
+      <styleUrl>#casino</styleUrl>
+      <Point><coordinates>113.5434,22.1899,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>东望洋新街 (国家地理同款机位)</name>
+      <description>小红书爆款机位：3x-5x长焦压缩空间感，老骑楼缝隙中拔地而起的新葡京</description>
+      <styleUrl>#sight</styleUrl>
+      <Point><coordinates>113.5463,22.1932,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>大三巴牌坊 &amp; 恋爱巷</name>
+      <description>澳门世界文化遗产标志，右侧石阶与优衣库2楼避人潮机位，恋爱巷粉黄画框</description>
+      <styleUrl>#sight</styleUrl>
+      <Point><coordinates>113.5408,22.1977,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>永利澳门 (发财树与发财水母鱼缸)</name>
+      <description>半岛店整点黄金发财树演出、深海水母圆柱鱼缸幽蓝剪影大片</description>
+      <styleUrl>#casino</styleUrl>
+      <Point><coordinates>113.5468,22.1882,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>官也街 (氹仔市集)</name>
+      <description>汇聚大利来记猪扒包、安德鲁葡挞、莫义记榴莲雪糕的美食街</description>
+      <styleUrl>#sight</styleUrl>
+      <Point><coordinates>113.5558,22.1534,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>伦敦人大本钟连廊天桥机位</name>
+      <description>小红书点赞最高机位：威尼斯人通往伦敦人的二楼连廊平台，无遮挡拍大本钟全景</description>
+      <styleUrl>#sight</styleUrl>
+      <Point><coordinates>113.5621,22.1465,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>巴黎人花园草坪 (埃菲尔铁塔机位)</name>
+      <description>巴黎人对面草坪公园，复古长椅顺光仰拍整座铁塔，法式浪漫大片</description>
+      <styleUrl>#sight</styleUrl>
+      <Point><coordinates>113.5605,22.1432,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>永利皇宫观光缆车 (SkyCab)</name>
+      <description>免费乘坐金龙空中缆车，居高临下俯瞰表演湖巨型音乐喷泉水舞</description>
+      <styleUrl>#casino</styleUrl>
+      <Point><coordinates>113.5672,22.1478,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>氹仔客运码头 (海路返深枢纽)</name>
+      <description>坐高速客轮直接回深圳蛇口母港，约70分钟，免去陆路口岸折返排队</description>
+      <styleUrl>#port</styleUrl>
+      <Point><coordinates>113.5772,22.1601,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>深圳蛇口邮轮母港</name>
+      <description>深圳南山海上门户，地铁12号线直通全城</description>
+      <styleUrl>#port</styleUrl>
+      <Point><coordinates>113.9135,22.4764,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>
